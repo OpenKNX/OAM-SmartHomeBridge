@@ -24,7 +24,7 @@
 
 
 # set product names, allows mapping of (devel) name in Project to a more consistent name in release
-# $settings = scripts/OpenKNX-Build-Settings.ps1
+# $settings = scripts/OpenBUS-Build-Settings.ps1
 
 # execute generic pre-build steps
 lib/OGM-Common/scripts/setup/reusable/Build-Release-Preprocess.ps1 $args[0]

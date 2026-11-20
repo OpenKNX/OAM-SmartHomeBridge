@@ -16,7 +16,7 @@
 #define ETS_ModuleId_LOG 5
 #define ETS_ModuleId_FCB 6
 #define MAIN_FirmwareName "Smart Home Bridge (Beta)"
-#define MAIN_OpenKnxId 0xAE
+#define MAIN_OpenBusId 0xAE
 #define MAIN_ApplicationNumber 42
 #define MAIN_ApplicationVersion -1
 #define MAIN_FirmwareRevision 0
