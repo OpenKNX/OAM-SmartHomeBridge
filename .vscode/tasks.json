@@ -11,12 +11,12 @@
             "group": "test"
         },
         {
-            "label": "OpenKNXproducer (DEV)",
+            "label": "OpenBUS-Producer (DEV)",
             "type": "shell",
             "options": {
                 "cwd": "${workspaceFolder}/src"
             },
-            "command": "OpenKNXproducer",
+            "command": "OpenBUS-Producer",
             "args": [
                 "create",
                 "--Debug",

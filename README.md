@@ -1,6 +1,6 @@
-# OpenKNX Smart Home Bridge
+# OpenBUS Smart Home Bridge
 
-Die OpenKNX Smart Home Bridge erlaubt KNX Geräte über Apple Home und Amazon Alexa zu steuern.
+Die OpenBUS Smart Home Bridge erlaubt KNX Geräte über Apple Home und Amazon Alexa zu steuern.
 
 ## Features
 
@@ -42,7 +42,7 @@ Weitere Details zu dem Prozess sind auf dieser Seite zu finden: https://github.c
 
 **Altes Gerät**
 - Das Gerät vom KNX Bus nehmen und mit USB mit dem Computer verbinden.
-- Mit einem Terminal auf die OpenKNX-Console verbinden
+- Mit einem Terminal auf die OpenBUS-Console verbinden
 - Das Gerät mit dem Netzwerk oder Wifi verbinden
 - Befehl 'hk' + ENTER eingeben
   Damit wird die Homekit Console gestartet
@@ -66,7 +66,7 @@ Zeilen mit "Controller data" kann es auch mehrere geben.
 
 - Gerät in Betrieb nehmen und die gleiche Geräte Konfiguration über die ETS einspielen.
 - Gerät vom KNX Bus nehmen und USB Kabel mit Computer verbinden
-- Mit einem Terminal mit der OpenKNX Console verbinden
+- Mit einem Terminal mit der OpenBUS Console verbinden
 - Gerät mit Netwerk oder Wifi verbinden.
 - Befehl 'hk' + ENTER eingeben
   Damit wird die Homekit Console gestartet#
@@ -99,11 +99,11 @@ Leider ist eine Übertragung nicht möglich. In der Alexa App die Smart Home Ger
 
 ## Firmware
 
-Eine vorkomplierte Firmware ist [hier](https://github.com/OpenKNX/OAM-SmartHomeBridge/releases) zu finden. ZIP Datei herunterladen, entpacken und der Anleitung im Readme folgen.
+Eine vorkomplierte Firmware ist [hier](https://github.com/RealOpenBUS/OAM-SmartHomeBridge/releases) zu finden. ZIP Datei herunterladen, entpacken und der Anleitung im Readme folgen.
 
 ## Hardware
 
-Als Hardware kann jede OpenKNX oder OpenKNX-Ready Hardware mit LAN oder WLAN verwendet werden.
+Als Hardware kann jede OpenBUS oder OpenKNX-Ready Hardware mit LAN oder WLAN verwendet werden.
 Die vorkompilierte Firmware unterstützt:
 
 - [REG1-LAN-TP-Base](http://device.openknx.de/REG1-LAN-TP-Base)
@@ -119,3 +119,7 @@ An PIN GPIO 8 (TX) und/oder GPIO 22 (am Stecker) kann mit einem 100 Ohm Wiederst
 ## Lizenz
 
 Diese Software steht unter der [GNU GPL v3](LICENSE).
+
+---
+
+This repository is derived from the OpenKNX project. Credits to all OpenKNX contributors.

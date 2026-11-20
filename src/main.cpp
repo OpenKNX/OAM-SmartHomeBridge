@@ -1,4 +1,4 @@
-#include "OpenKNX.h"
+#include "OpenBUS.h"
 #include "DNSServer.h"
 #include "NetworkModule.h"
 #include "FileTransferModule.h"
@@ -41,11 +41,11 @@ void progLedOff()
 }
 
 #endif
- // Adafruit_NeoPixel pixels(1, OPENKNX_SERIALLED_PIN, NEO_GRB + NEO_KHZ800);
+ // Adafruit_NeoPixel pixels(1, OPENBUS_SERIALLED_PIN, NEO_GRB + NEO_KHZ800);
 
 void setup()
 {
-  openknx.init();
+  openbus.init();
  
 // GPIO1 is used for serial TX, special handling needed to turn of Serial
 #if (USE_PROG_LED_ON_SERIAL_TX == 1)
@@ -54,21 +54,21 @@ void setup()
   knx.setProgLedOnCallback(progLedOn);
 #endif
 #ifdef WLAN_WifiSSID
-  openknx.addModule(3, openknxWLANModule);
+  openbus.addModule(3, openbusWLANModule);
 #endif
 #ifdef NET_ModuleVersion
-  openknx.addModule(2, openknxNetwork);
+  openbus.addModule(2, openbusNetwork);
 #endif
-  openknx.addModule(1, openknxLogic);
+  openbus.addModule(1, openbusLogic);
 
 #ifdef ARDUINO_ARCH_RP2040
-  openknx.addModule(5, openknxUsbExchangeModule);
-  openknx.addModule(6, openknxFileTransferModule);
+  openbus.addModule(5, openbusUsbExchangeModule);
+  openbus.addModule(6, openbusFileTransferModule);
 #endif
-  openknx.addModule(7, openknxSmartHomeBridgeModule);
-  openknx.addModule(8, openknxFunctionBlocksModule);
-  openknx.addModule(9, openknxNetworkBridgeModule);
-  openknx.setup();
+  openbus.addModule(7, openbusSmartHomeBridgeModule);
+  openbus.addModule(8, openbusFunctionBlocksModule);
+  openbus.addModule(9, openbusNetworkBridgeModule);
+  openbus.setup();
 
 #ifdef PROG_BUTTON_PIN2
   if (PROG_BUTTON_PIN2_INTERRUPT_ON == FALLING)
@@ -112,16 +112,16 @@ void loop()
       knx.toggleProgMode();
   }
 #endif
-  openknx.loop();
+  openbus.loop();
 }
 
-#ifdef OPENKNX_DUALCORE
+#ifdef OPENBUS_DUALCORE
 void setup1()
 {
-  openknx.setup1();
+  openbus.setup1();
 }
 void loop1()
 {
-  openknx.loop1();
+  openbus.loop1();
 }
 #endif

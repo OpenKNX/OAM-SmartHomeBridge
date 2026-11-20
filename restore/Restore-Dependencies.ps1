@@ -1,7 +1,7 @@
 <#
 Open ■
 ┬────┴  Restore-Dependencies
-■ KNX   2024 OpenKNX - Erkan Çolak
+■ BUS   2024 OpenBUS - Erkan Çolak
 
 FILEPATH: restore/Restore-Dependencies.ps1
 
@@ -132,7 +132,7 @@ function Test-SymbolicLinkPermission {
   return $bRet
 }
 
-function OpenKNX_ShowLogo($AddCustomText = $null) {
+function OpenBUS_ShowLogo($AddCustomText = $null) {
   Write-Host ""
   Write-Host "Open " -NoNewline
   #Write-Host "■" -ForegroundColor Green
@@ -150,7 +150,7 @@ function OpenKNX_ShowLogo($AddCustomText = $null) {
 
   #Write-Host "■" -NoNewline -ForegroundColor Green
   Write-Host "$( [char]::ConvertFromUtf32(0x25A0) )" -NoNewline -ForegroundColor Green
-  Write-Host " KNX"
+  Write-Host " BUS"
   Write-Host ""
 }
 
@@ -650,7 +650,7 @@ function CreateSymbolicLink ($projectDir, $projectFiles) {
 
 # Beispielaufruf der Funktion
 Clear-Host
-OpenKNX_ShowLogo -AddCustomText "Restore Dependencies"
+OpenBUS_ShowLogo -AddCustomText "Restore Dependencies"
 Write-Host "Starting to Restore depended projects..." -ForegroundColor Green
 
 CheckOS # check on which os we are running
@@ -703,4 +703,4 @@ if ($GitCheckoutMode -ne "None") {
 
 if($Verbose) { Write-Host -ForegroundColor Yellow "- Checking and creating symbolic links for each project file." }
 CreateSymbolicLink $projectDir $projectFilesGitInfo
-OpenKNX_ShowLogo -AddCustomText "Restore Dependencies: Done $([Char]0x221A)"
+OpenBUS_ShowLogo -AddCustomText "Restore Dependencies: Done $([Char]0x221A)"

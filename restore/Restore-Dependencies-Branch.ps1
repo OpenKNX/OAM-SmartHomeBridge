@@ -1,7 +1,7 @@
 <#
 Open ■
 ┬────┴  Restore-Dependencies
-■ KNX   2024 OpenKNX - Erkan Çolak
+■ BUS   2024 OpenBUS - Erkan Çolak
 
 FILEPATH: restore/Restore-Dependencies-Branch.ps1
 #>
