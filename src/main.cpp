@@ -7,6 +7,7 @@
 #include "FunctionBlocksModule.h"
 #include "NetworkBridgeModule.h"
 #include "pins_arduino.h"
+#include "HardwareConfig/Helpers/HardwareProfileModule.h"
 
 #ifdef PROG_BUTTON_PIN2
 #ifndef PROG_BUTTON_PIN2_INTERRUPT_ON
@@ -68,6 +69,7 @@ void setup()
   openbus.addModule(7, openbusSmartHomeBridgeModule);
   openbus.addModule(8, openbusFunctionBlocksModule);
   openbus.addModule(9, openbusNetworkBridgeModule);
+  openbus.addModule(10, openbusHardwareProfileModule); // device query and check of the hardware selected in ETS
   openbus.setup();
 
 #ifdef PROG_BUTTON_PIN2
