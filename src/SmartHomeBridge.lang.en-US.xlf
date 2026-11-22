@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file original="HardwareProfile.conf.xml" datatype="xml" source-language="de-DE" target-language="en-US" tool-id="OpenBUS-Producer">
+    <header>
+      <tool tool-id="OpenBUS-Producer" tool-name="OpenBUS-Producer" />
+      <note>Translation file of OpenBUS-Producer (command 'translations'). Translate the text of each &lt;source&gt; into &lt;target&gt; and set state="translated". Keep placeholders literally: %...% (e.g. %C% channel number, %Z% channel letter, configuration values) and dynamic text references {{0}} / {{0:default text}} (translate only the default text after the colon). Units in file 'obsolete' are not used anymore, they are kept for reference.</note>
+    </header>
+    <body>
+      <trans-unit id="t945d2bcd53">
+        <source>Gerät</source>
+        <target state="translated">Device</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.conf.xml: op:config[%HWP_PageText%]</context>
+          <context context-type="x-location">HardwareProfile.script.js: line 6: calcText</context>
+          <context context-type="x-location">HardwareProfile.share.xml: Channel[HardwareProfile]@Text</context>
+          <context context-type="x-location">SmartHomeBridge-Dev.xml: op:define[HWP]@configTransferName</context>
+          <context context-type="x-location">SmartHomeBridge-Release.xml: op:define[HWP]@configTransferName</context>
+          <context context-type="x-location">SmartHomeBridge.xml: op:define[HWP]@configTransferName</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="HardwareProfile.script.js" datatype="xml" source-language="de-DE" target-language="en-US" tool-id="OpenBUS-Producer">
+    <header>
+      <tool tool-id="OpenBUS-Producer" tool-name="OpenBUS-Producer" />
+    </header>
+    <body>
+      <trans-unit id="t32010b1f3a">
+        <source>Gerät (nicht gewählt)</source>
+        <target state="translated">Device (not selected)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 6: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t870f0ba12d">
+        <source>Gerät eines Drittanbieters</source>
+        <target state="translated">Third-party device</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tb20b0bbeb3">
+        <source>KNX TP</source>
+        <target state="translated">KNX TP</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t2ecd17a073">
+        <source>LAN</source>
+        <target state="translated">LAN</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="te50d347f8e">
+        <source>WLAN</source>
+        <target state="translated">Wi-Fi</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t574ff9b0c4">
+        <source>Display</source>
+        <target state="translated">Display</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tdd5f1a6a8b">
+        <source>Echtzeituhr (RTC)</source>
+        <target state="translated">Real-time clock (RTC)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="te180d49a0e">
+        <source>SD-Karte</source>
+        <target state="translated">SD card</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t22ca435ae9">
+        <source>Summer / Vibration</source>
+        <target state="translated">Buzzer / vibration</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 12: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="td8bdb67eaf">
+        <source>Binäreingänge</source>
+        <target state="translated">Binary Inputs</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 15: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t9e55faa772">
+        <source>Status-LEDs</source>
+        <target state="translated">Status LEDs</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 15: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t8dc3c36210">
+        <source>Flash-Speicher</source>
+        <target state="translated">Flash memory</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 15: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="td6eb004538">
+        <source>Gerät wird gelesen ...</source>
+        <target state="translated">Reading the device ...</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 33: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t10d842f93a">
+        <source>Keine Antwort auf die Geräteabfrage. Die Firmware des Geräts ist vermutlich älter als diese Applikation (sie kennt die Abfrage nicht) oder das Gerät ist nicht erreichbar. Firmware aktualisieren oder den Gerätetyp oben von Hand wählen. (</source>
+        <target state="translated">No response to the device query. The device firmware is probably older than this application (it does not support the query) or the device cannot be reached. Update the firmware or select the device type above manually. (</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 41: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t00d9025dc4">
+        <source>Keine Antwort vom Gerät (leere Antwort)</source>
+        <target state="translated">No response from the device (empty response)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 47: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="taabfc7cbd7" xml:space="preserve">
+        <source>Das Gerät meldet Fehler </source>
+        <target state="translated">The device reports error </target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 49: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t135d992048">
+        <source>Antwort des Geräts zu kurz (</source>
+        <target state="translated">Device response too short (</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 51: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t8facea5315" xml:space="preserve">
+        <source> Byte)</source>
+        <target state="translated"> bytes)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 51: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t7f2842dae5" xml:space="preserve">
+        <source>Gerätetyp </source>
+        <target state="translated">Device type </target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 57: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t6d0ce540bc" xml:space="preserve">
+        <source> ist dieser Applikation unbekannt. Applikation aktualisieren.</source>
+        <target state="translated"> is unknown to this application. Update the application.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 57: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t0aa8b7d233" xml:space="preserve">
+        <source> (Gerät: ja)</source>
+        <target state="translated"> (device: yes)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 70: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t79aec7e10c" xml:space="preserve">
+        <source> (Gerät: nein)</source>
+        <target state="translated"> (device: no)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 70: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tae5b482a8b" xml:space="preserve">
+        <source> (Gerät: </source>
+        <target state="translated"> (device: </target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 73: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t1ab8766869" xml:space="preserve">
+        <source>Gerät: </source>
+        <target state="translated">Device: </target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 77: calcText</context>
+          <context context-type="x-location">HardwareProfile.script.js: line 79: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tb8926af7ad" xml:space="preserve">
+        <source> erkannt. Abweichend gebaut: </source>
+        <target state="translated"> detected. Differences: </target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 77: calcText</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t2bdecd1b45">
+        <source>) erkannt.</source>
+        <target state="translated">) detected.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.script.js: line 79: calcText</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="HardwareProfile.share.xml" datatype="xml" source-language="de-DE" target-language="en-US" tool-id="OpenBUS-Producer">
+    <header>
+      <tool tool-id="OpenBUS-Producer" tool-name="OpenBUS-Producer" />
+    </header>
+    <body>
+      <trans-unit id="tc0d07f99b5">
+        <source>Nicht gewählt</source>
+        <target state="translated">Not selected</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterType[HWPHardwareSelect]/TypeRestriction/Enumeration[=0]@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t50a81227e3">
+        <source>OpenKNX REG1 Basismodul LAN+TP</source>
+        <target state="translated">OpenKNX REG1 Base Module LAN+TP</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterType[HWPHardwareSelect]/TypeRestriction/Enumeration[=4129]@Text</context>
+          <context context-type="x-location">HardwareProfile.share.xml: when/choose/when/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t19f4f32b2f">
+        <source>OpenKNX REG1 Basismodul LAN</source>
+        <target state="translated">OpenKNX REG1 Base Module LAN</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterType[HWPHardwareSelect]/TypeRestriction/Enumeration[=4130]@Text</context>
+          <context context-type="x-location">HardwareProfile.share.xml: when/choose/when/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tc5a7a7f54e">
+        <source>Adafruit ESP32 Feather V2</source>
+        <target state="translated">Adafruit ESP32 Feather V2</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterType[HWPHardwareSelect]/TypeRestriction/Enumeration[=8704]@Text</context>
+          <context context-type="x-location">HardwareProfile.share.xml: when/choose/when/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tb09e80ef4b">
+        <source>Gerätetyp</source>
+        <target state="translated">Device Type</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: Parameter[HardwareSelect]@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t9dec87dfba">
+        <source>{{0:Gerät}}</source>
+        <target state="translated">{{0:Device}}</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[Profile]@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t71524b9b62">
+        <source>Gerät auswählen</source>
+        <target state="translated">Select Device</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[Profile]/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tbd68bf9205">
+        <source>Diese Applikation gilt für mehrere Geräte. Wählen Sie das Gerät aus, das verbaut ist. Ohne Auswahl bleiben alle Einstellungen sichtbar.</source>
+        <target state="translated">This application supports several devices. Select the device that is installed. Without a selection, all settings remain visible.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[Profile]/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t4aa9a7355a">
+        <source>Oder automatisch erkennen</source>
+        <target state="translated">Or Detect Automatically</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[Profile]/choose/when/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="tc953dabb2a">
+        <source>Vom Gerät lesen</source>
+        <target state="translated">Read From Device</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: Button[%AID%_B-%TT%00001]@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t1011fa22fe" xml:space="preserve">
+        <source>„Vom Gerät lesen“ ist grau/inaktiv?
+1. Physikalische Adresse programmieren (wenn nötig: Programmiertaste drücken).
+2. Links eine andere Seite anklicken, dann zurück auf diese Seite.
+3. Button klicken: Gerätetyp wird ausgelesen und eingestellt.</source>
+        <target state="translated">"Read from device" is grayed out/inactive?
+1. Program the individual address (if necessary: press the programming button).
+2. Click another page on the left, then come back to this page.
+3. Click the button: the device type is read and set.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[Profile]/choose/when/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t9f6a744fc8">
+        <source>KNX-TP-Reiheneinbaugerät für die 35-mm-Hutschiene mit 10/100Base-T Ethernet (ESP32), komplett busversorgt, für die Verbindung von KNX und IP.</source>
+        <target state="translated">KNX TP device for 35 mm DIN rails with 10/100Base-T Ethernet (ESP32), fully bus-powered, for connecting KNX and IP.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[ProfileCard]/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t38a889dac1">
+        <source>KNX-IP-Reiheneinbaugerät für die 35-mm-Hutschiene mit 10/100Base-T Ethernet (ESP32), für die Verbindung von KNX und IP.</source>
+        <target state="translated">KNX IP device for 35 mm DIN rails with 10/100Base-T Ethernet (ESP32), for connecting KNX and IP.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[ProfileCard]/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t45361302c1">
+        <source>Die Einstellungen dieser Applikation sind auf dieses Gerät abgestimmt.</source>
+        <target state="translated">The settings of this application are tailored to this device.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: ParameterBlock[ProfileCard]/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t3bcd729868">
+        <source>Hardware eines Drittanbieters. OpenBUS ist ein Open-Source-Projekt ohne geschäftliche Verbindung zum Hersteller und liefert nur die Firmware. Gewährleistung, Support und Produktsicherheit liegen beim Hersteller der Hardware.</source>
+        <target state="translated">Third-party hardware. OpenBUS is an open-source project with no business relationship with the manufacturer; it only provides the firmware. Warranty, support and product safety are the responsibility of the hardware manufacturer.</target>
+        <context-group purpose="location">
+          <context context-type="x-location">HardwareProfile.share.xml: when/choose/when/ParameterSeparator@Text</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="SmartHomeBridge-Dev.xml" datatype="xml" source-language="de-DE" target-language="en-US" tool-id="OpenBUS-Producer">
+    <header>
+      <tool tool-id="OpenBUS-Producer" tool-name="OpenBUS-Producer" />
+    </header>
+    <body>
+      <trans-unit id="t75e088787c">
+        <source>Smart Home Bridge</source>
+        <target state="translated">Smart Home Bridge</target>
+        <context-group purpose="location">
+          <context context-type="x-location">SmartHomeBridge-Dev.xml: op:ETS@ProductName</context>
+          <context context-type="x-location">SmartHomeBridge-Release.xml: op:ETS@ProductName</context>
+          <context context-type="x-location">SmartHomeBridge.xml: op:ETS@ProductName</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="SmartHomeBridge.conf.xml" datatype="xml" source-language="de-DE" target-language="en-US" tool-id="OpenBUS-Producer">
+    <header>
+      <tool tool-id="OpenBUS-Producer" tool-name="OpenBUS-Producer" />
+    </header>
+    <body>
+      <trans-unit id="t7b04242266">
+        <source>Web-View-Einstellungen (Beta)</source>
+        <target state="translated">Web view settings (beta)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">SmartHomeBridge.conf.xml: op:config[%BRI_DisplaySettingsTitle%]</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="obsolete" datatype="xml" source-language="de-DE" target-language="en-US" tool-id="OpenBUS-Producer">
+    <header>
+      <tool tool-id="OpenBUS-Producer" tool-name="OpenBUS-Producer" />
+    </header>
+    <body>
+      <trans-unit id="t8d38362b60">
+        <source>Web View Einstellungen (Beta)</source>
+        <target state="translated">Web view settings (beta)</target>
+        <context-group purpose="location">
+          <context context-type="x-location">SmartHomeBridge.conf.xml: op:config[%BRI_DisplaySettingsTitle%]</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
