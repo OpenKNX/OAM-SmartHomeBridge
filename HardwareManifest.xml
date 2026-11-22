@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Hardware profile manifest of OAM-SmartHomeBridge, read by lib/OGM-HardwareConfig/generator/Build-HardwareProfile.ps1
+  (called by the release build of OGM-Common). Commit this file and HardwareManifest.slots.
+
+  Boards: every release env; the boards are defined in lib/OGM-HardwareConfig/include (DEVICE_HW_ID).
+  unselected="showAll": after an application update the selection is "not selected"; until a device is chosen every
+  setting stays visible, so a download does not reset settings of the user (ETS writes the default of invisible parameters).
+-->
+<HardwareManifest prefix="HWP" moduleType="45" text="Gerät" unselected="showAll">
+  <Output conf="src/HardwareProfile.conf.xml" share="src/HardwareProfile.share.xml" script="src/HardwareProfile.script.js" header="include/HardwareProfileData.h" />
+  <Import href="lib/OGM-HardwareConfig/generator/capabilities/Common.caps.xml" />
+
+  <!-- hardware page: device selection, device card and "Vom Gerät lesen" -->
+  <Page text="Gerät" icon="memory"
+        intro="Diese Applikation gilt für mehrere Geräte. Wählen Sie das Gerät aus, das verbaut ist. Ohne Auswahl bleiben alle Einstellungen sichtbar." />
+  <InfoImage style="card" />
+  <Notice when="ThirdParty" title="Hardware eines Drittanbieters. OpenBUS ist ein Open-Source-Projekt ohne geschäftliche Verbindung zum Hersteller und liefert nur die Firmware. Gewährleistung, Support und Produktsicherheit liegen beim Hersteller der Hardware." />
+
+  <Boards platformio="release_*" />
+</HardwareManifest>

@@ -1,0 +1,21 @@
+# Board slots of the GPIO role parameters (Build-HardwareProfile.ps1). Commit this file.
+# Never edit or reuse a number: it is part of the ETS parameter ID of every GPIO role.
+0x1021 = 0
+0x1022 = 1
+0x2200 = 2
+# Bit order of the device query (firmware in the field reads by position): a name keeps its bit, new names are appended; never remove a line.
+cap 0 = ThirdParty
+cap 1 = Tp
+cap 2 = Lan
+cap 3 = Wifi
+cap 4 = Display
+cap 5 = Rtc
+cap 6 = SdCard
+cap 7 = Buzzer
+val 0 = BinaryInputs
+val 1 = StatusLeds
+val 2 = FlashMB
+# ETS content per product XML: ets "<file>" <ApplicationVersion> <fingerprint>; kept until the version changes
+ets "SmartHomeBridge-Dev.xml" 2.13.0 10ED949CA99BCB30
+ets "SmartHomeBridge-Release.xml" %ReleaseApplicationVersion% 4E06C6C1F5AD42C7
+ets "SmartHomeBridge.xml" %ReleaseApplicationVersion% 4CAE68119AED86E5
