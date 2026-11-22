@@ -18,6 +18,24 @@
           <context context-type="x-location">SmartHomeBridge.xml: op:define[HWP]@configTransferName</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="t222de8b2c8">
+        <source>OpenBUS</source>
+        <target state="translated">OpenBUS</target>
+        <context-group purpose="location">
+          <context context-type="x-location">SmartHomeBridge-Dev.xml: Channel[BASE_Main]@Text</context>
+          <context context-type="x-location">SmartHomeBridge-Release.xml: Channel[BASE_Main]@Text</context>
+          <context context-type="x-location">SmartHomeBridge.xml: Channel[BASE_Main]@Text</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="t52ef4f28fe">
+        <source>Erweitert</source>
+        <target state="translated">Advanced</target>
+        <context-group purpose="location">
+          <context context-type="x-location">SmartHomeBridge-Dev.xml: ParameterBlock[BASE_Extended]@Text</context>
+          <context context-type="x-location">SmartHomeBridge-Release.xml: ParameterBlock[BASE_Extended]@Text</context>
+          <context context-type="x-location">SmartHomeBridge.xml: ParameterBlock[BASE_Extended]@Text</context>
+        </context-group>
+      </trans-unit>
     </body>
   </file>
   <file original="HardwareProfile.script.js" datatype="xml" source-language="de-DE" target-language="en-US" tool-id="OpenBUS-Producer">
