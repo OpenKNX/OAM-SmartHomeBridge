@@ -33,20 +33,36 @@ Die OpenBUS Smart Home Bridge erlaubt KNX Geräte über Apple Home und Amazon Al
 Die Anwenderdokumentation ist [hier](./doc/Applikationsbeschreibung.md) zu finden.
 
 
+## HomeKit Implementierung
+
+HomeKit wird mit dem [Espressif HomeKit SDK](https://github.com/espressif/esp-homekit-sdk) umgesetzt (bis Version 2.5 mit HomeSpan).
+Beim ersten Start einer Firmware mit dem Espressif SDK werden Geräte-ID, Schlüssel und Kopplungen von HomeSpan übernommen.
+Die Geräte bleiben in der Home App mit Räumen, Szenen und Automationen erhalten, eine neue Kopplung ist nicht nötig.
+Die HomeSpan Daten bleiben im Gerät gespeichert, werden aber nicht mehr verwendet.
+
+Konsolenbefehle (OpenBUS-Console, `hk` zeigt alle Befehle):
+
+| Befehl       | Funktion                                                          |
+|--------------|-------------------------------------------------------------------|
+| `hk info`    | Geräte-ID und gekoppelte Controller anzeigen                      |
+| `hk export`  | Kopplungsdaten zum Übertragen auf ein anderes Gerät ausgeben      |
+| `hka <Daten>`| Übertragen: Accessory Daten einfügen (in zwei Teilen)             |
+| `hkc <Daten>`| Übertragen: Controller Daten einfügen (je Controller einmal)      |
+| `hk save`    | Übertragen: Daten speichern und neu starten                       |
+| `hk cancel`  | Übertragen: eingefügte Daten verwerfen                            |
+| `hk unpair`  | Alle HomeKit Kopplungen löschen (Geräte-ID bleibt)                |
+| `hk reset`   | Geräte-ID und alle Kopplungen löschen, Neustart                   |
+
 ## Übertragung des HomeKit Pairings von einem Gerät zu einem anderen
 
 Wichtig bei den Prozess ist, dass immer nur eines der beiden Geräte eingeschalten sein darf.
 Die beiden Geräte benötigen die gleiche Gerätekonfiguration in der ETS.
-Die Firmware darf sich unterscheiden.
-Weitere Details zu dem Prozess sind auf dieser Seite zu finden: https://github.com/HomeSpan/HomeSpan/blob/master/docs/Cloning.md#cloning-a-homespan-device
+Die Firmware darf sich unterscheiden. Das Datenformat ist das von HomeSpan, Daten eines Gerätes mit HomeSpan Firmware (bis Version 2.5) können ebenfalls verwendet werden.
 
 **Altes Gerät**
 - Das Gerät vom KNX Bus nehmen und mit USB mit dem Computer verbinden.
 - Mit einem Terminal auf die OpenBUS-Console verbinden
-- Das Gerät mit dem Netzwerk oder Wifi verbinden
-- Befehl 'hk' + ENTER eingeben
-  Damit wird die Homekit Console gestartet
-- Befehl 'P' + ENTER eingeben
+- Befehl `hk export` + ENTER eingeben
   Auf der Console erscheint nun eine Block ähnlich diesem Beispiel:
 ```
 *** Pairing Data used for Cloning another Device
@@ -55,29 +71,28 @@ Accessory data:  M0M6RTM6Mjk6MzU6QTA6NzY8ZEvYrUkwU5eCoS2MnfhyqT834xZhBjn0vIgoLOl
 Controller data: AQE2MTQ1N0E0RC1FNjUzLTA0M8gtQTYxQy1FRTg1RjhDOUVCQjl3I0SvCSPzuiEvBh2SzYzs8xGrs+URmK2TkalbNQAYTw==
 
 *** End Pairing Data
-```  
 
-Zeilen mit "Controller data" kann es auch mehrere geben.
+Import on the other device (OpenBUS console, one line after the other):
+hka M0M6RTM6Mjk6MzU6QTA6NzY8ZEvYrUkwU5eCoS2MnfhyqT834xZhBjn0vIgoLOlSrP697eRZou0l
+hka 0Ks60Rdmsa6uSjnwrBkwFkM1+ZaRMQry1r3t5Fmi7SXQqzrRF2axrq5KOfCsGTAWQzX5lpExCvLU=
+hkc AQE2MTQ1N0E0RC1FNjUzLTA0M8gtQTYxQy1FRTg1RjhDOUVCQjl3I0SvCSPzuiEvBh2SzYzs8xGrs+URmK2TkalbNQAYTw==
+hk save
+```
+- Zeilen mit "Controller data" bzw. "hkc" kann es auch mehrere geben.
+- Altes Gerät von der Stromversorgung (bzw. dem KNX Bus) trennen.
 
-- Diesen Abschnitt in die Zwischenablage kopieren und irgendwo sichern
-- Altes Gerät von der Stromversorgung (bzw. KNX Bus) trennen
+Bei einem alten Gerät mit HomeSpan Firmware (bis Version 2.5): Befehl `hk` eingeben (startet die HomeSpan Console) und dann `P`.
+Die Accessory Daten müssen dann für `hka` selbst in zwei Teile zu je 76 Zeichen geteilt werden.
 
 **Neues Gerät**
 
 - Gerät in Betrieb nehmen und die gleiche Geräte Konfiguration über die ETS einspielen.
 - Gerät vom KNX Bus nehmen und USB Kabel mit Computer verbinden
 - Mit einem Terminal mit der OpenBUS Console verbinden
-- Gerät mit Netwerk oder Wifi verbinden.
-- Befehl 'hk' + ENTER eingeben
-  Damit wird die Homekit Console gestartet#
-- Befehl 'C' + ENTER eingeben
-- Es werden nun die "Accessory data" abgefragt. 
-- Die Accessory Daten einfügen (In der Console wird dabei nichts angezeigt) und mit ENTER bestätigen (Nun erscheine 6 Hex Zahlen)
-- Es werden nun die "Controller data" abgefragt
-- Die Controller Daten einfügen (In der Console wird dabei nichts angezeigt) und mit ENTER bestätigen (Nun erscheine eine Längere Zeichenkette (GUID))
-- Sind weitere Controller Daten beim Export exportiert worden, den Vorgang wiederholen
-- Sind alle Controller Daten eingefügt worden, die Abfrage nach weiteren Controller Daten einfach mit ENTER bestätigen
-- Es erfolgt eine Abrage "Saved Cloned Pairing Data (y/n)", diese mit y und ENTER bestätigen
+- Die Zeilen nach "Import on the other device" der Reihe nach einfügen und jeweils mit ENTER bestätigen
+  (die Zeilen der OpenBUS Console sind auf 100 Zeichen begrenzt, deshalb werden die Accessory Daten in zwei Teilen eingefügt).
+  Nach dem zweiten `hka` erscheint die Geräte-ID, nach jedem `hkc` die ID des Controllers.
+- Mit `hk save` werden die Daten gespeichert und das Gerät startet neu
 - Prüfen ob HomeKit funktioniert
 
 **Altes Gerät wiederverwenden**
@@ -87,9 +102,7 @@ Dazu muss sicher gestellt werden, dass es nicht gleichzeitig mit dem neuen Gerä
 
 - Beim alten Gerät die Stromversorgung (bzw. den KNX Bus) trennen.
 - Altes Gerät mit USB verbinden und die Console verbinden
-- Altes Gerät mit Netzwerk oder Wifi verbinden
-- Befehl 'hk' eingeben
-- Mit '' Factory reset auslösen
+- Befehl `hk reset` eingeben (Geräte-ID und Kopplungen werden gelöscht)
 - Nun kann das alte Gerät beliebig wieder verwendet werden
 - Das neue Gerät kann nun ebenfalls wieder in Betrieb genommen werden.
 
