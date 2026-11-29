@@ -18,6 +18,9 @@
 
   <op:config name="%NET_ServiceNTP%" value="1" />
   <op:config name="%NET_WifiTool%" value="1" />
+  <!-- WiFi assistant follows the selected device (HardwareManifest.xml <Fix name="WifiAssistantOn/Off">): the checkbox only
+       while no device is selected; this file is loaded before HardwareProfile.conf.xml, so %HWP_SelectRef% is replaced after it -->
+  <op:config name="%NET_WifiAssistantSelectRef%" value="%HWP_SelectRef%" />
   <op:config name="%NET_ServiceHTTP%" value="1" />
 
 

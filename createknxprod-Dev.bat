@@ -1,2 +1,2 @@
 cls
-openbusproducer create src/SmartHomeBridge-Dev.xml -h ./include/knxprod.h -o SmartHomeBridge-Dev.knxprod -debug --ExchangeKoTexts
+openbus-producer create src/SmartHomeBridge-Dev.xml -h ./include/knxprod.h -o SmartHomeBridge-Dev.knxprod -debug --ExchangeKoTexts

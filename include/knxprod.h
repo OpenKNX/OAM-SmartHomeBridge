@@ -17,13 +17,14 @@
 #define ETS_ModuleId_LOG 6
 #define ETS_ModuleId_FCB 7
 #define ETS_ModuleId_HWP 8
+#define ETS_ModuleId_FTM 9
 #define MAIN_FirmwareName "Smart Home Bridge"
 #define MAIN_OpenBusId 0xAE
 #define MAIN_ApplicationNumber 42
 #define MAIN_ApplicationVersion 37
 #define MAIN_FirmwareRevision 0
 #define MAIN_ApplicationEncoding iso-8859-15
-#define MAIN_ParameterSize 22045
+#define MAIN_ParameterSize 22064
 #define MAIN_MaxKoNumber 1839
 #define MAIN_OrderNumber "MGKnxBRI"
 #define BASE_ModuleVersion 32
@@ -117,6 +118,9 @@
 #define BASE_ModuleEnabled_HWP                   110      // 1 Bit, Bit 0
 #define     BASE_ModuleEnabled_HWPMask 0x01
 #define     BASE_ModuleEnabled_HWPShift 0
+#define BASE_ModuleEnabled_FTM                   111      // 1 Bit, Bit 7
+#define     BASE_ModuleEnabled_FTMMask 0x80
+#define     BASE_ModuleEnabled_FTMShift 7
 
 // Zeitbasis
 #define ParamBASE_StartupDelayBase                    ((knx.paramByte(BASE_StartupDelayBase) & BASE_StartupDelayBaseMask) >> BASE_StartupDelayBaseShift)
@@ -187,6 +191,8 @@
 #define ParamBASE_ModuleEnabled_FCB                   ((bool)(knx.paramByte(BASE_ModuleEnabled_FCB) & BASE_ModuleEnabled_FCBMask))
 // HWP
 #define ParamBASE_ModuleEnabled_HWP                   ((bool)(knx.paramByte(BASE_ModuleEnabled_HWP) & BASE_ModuleEnabled_HWPMask))
+// FTM
+#define ParamBASE_ModuleEnabled_FTM                   ((bool)(knx.paramByte(BASE_ModuleEnabled_FTM) & BASE_ModuleEnabled_FTMMask))
 
 #define BASE_KoHeartbeat 1
 #define BASE_KoTime 2
@@ -4349,6 +4355,19 @@
 
 // Gerätetyp
 #define ParamHWP_HardwareSelect                      (knx.paramWord(HWP_HardwareSelect))
+
+#define FTM_Security                            22045      // 8 Bits, Bit 7-0
+#define FTM_Password                            22046      // char*, 16 Byte
+#define     FTM_PasswordLength 16
+#define FTM_AuthTimeout                         22062      // uint16_t
+
+// Zugriff
+#define ParamFTM_Security                            (knx.paramByte(FTM_Security))
+// Passwort
+#define ParamFTM_Password                            (knx.paramData(FTM_Password))
+#define ParamFTM_PasswordStr                         (knx.paramString(FTM_Password, FTM_PasswordLength))
+// Abmeldung bei Leerlauf
+#define ParamFTM_AuthTimeout                         (knx.paramWord(FTM_AuthTimeout))
 
 
 // enumeration types

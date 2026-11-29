@@ -64,8 +64,8 @@ void setup()
 
 #ifdef ARDUINO_ARCH_RP2040
   openbus.addModule(5, openbusUsbExchangeModule);
-  openbus.addModule(6, openbusFileTransferModule);
 #endif
+  openbus.addModule(6, openbusFileTransferModule);
   openbus.addModule(7, openbusSmartHomeBridgeModule);
   openbus.addModule(8, openbusFunctionBlocksModule);
   openbus.addModule(9, openbusNetworkBridgeModule);

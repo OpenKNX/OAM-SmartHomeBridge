@@ -17,5 +17,15 @@
   <InfoImage style="card" />
   <Notice when="ThirdParty" title="Hardware eines Drittanbieters. OpenBUS ist ein Open-Source-Projekt ohne geschäftliche Verbindung zum Hersteller und liefert nur die Firmware. Gewährleistung, Support und Produktsicherheit liegen beim Hersteller der Hardware." />
 
+  <!-- WiFi assistant of OFM-Network (NET_WifiAssistant, NET = ModuleType 12, no memory, shows the page "WiFi-Assistent"): on
+       hardware with WiFi (firmware with KNX_IP_WIFI) on, without WiFi off. show="assign": the checkbox stays in OFM-Network,
+       which hides it while a device is selected (%NET_WifiAssistantSelectRef% in src/SmartHomeBridge.conf.xml); not selected:
+       the own value. Blocks Fix_WifiAssistantOn/Off are included in the page "Erweitert" of the product XMLs (an Assign must
+       sit in a ParameterBlock) -->
+  <Fixes output="src/HardwareProfile.fixes.gen.xml">
+    <Fix name="WifiAssistantOn"  capability="Wifi"  ref="%AID%_P-1201004_R-120100400" value="1" show="assign" />
+    <Fix name="WifiAssistantOff" capability="!Wifi" ref="%AID%_P-1201004_R-120100400" value="0" show="assign" />
+  </Fixes>
+
   <Boards platformio="release_*" />
 </HardwareManifest>
