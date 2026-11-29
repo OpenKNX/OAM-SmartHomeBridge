@@ -86,9 +86,9 @@
         <ParameterBlock Id="%AID%_PB-nnn" Name="BASE_Extended" Text="Erweitert" Icon="format-list-text" HelpContext="BASE-OpenBUS">
           <op:include href="../lib/OGM-Common/src/Common.share.xml" xpath="//ApplicationProgram/Dynamic/Channel/ParameterBlock[@Name='Extended']/*" IsInner="true" prefix="BASE" />
           <op:include href="../lib/OFM-FileTransferModule/src/FileTransfer.share.xml" xpath="//Dynamic/Channel/ParameterBlock/*" IsInner="true" prefix="FTM" />
-          <!-- WiFi assistant per device (HardwareManifest.xml <Fix name="WifiAssistantOn/Off" show="assign">): set when the device is
+          <!-- WiFi assistant per device (HardwareManifest.xml <Fix name="WifiAssistantOn" show="assign">): set when the device is
                selected; an Assign must sit in a ParameterBlock, so the blocks go into this page -->
-          <op:include href="HardwareProfile.fixes.gen.xml" xpath="//Block[@name='Fix_WifiAssistantOn' or @name='Fix_WifiAssistantOff']/*" />
+          <op:include href="HardwareProfile.fixes.gen.xml" xpath="//Block[@name='Fix_WifiAssistantOn']/*" />
         </ParameterBlock>
         <op:include href="../lib/OGM-Common/src/Common.share.xml" xpath="//ApplicationProgram/Dynamic/Channel/*[not(self::ParameterBlock[@Name='Basic']) and not(self::ParameterBlock[@Name='Extended'])]" prefix="BASE" />
       </Channel>

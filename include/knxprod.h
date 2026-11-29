@@ -18,10 +18,10 @@
 #define ETS_ModuleId_FCB 7
 #define ETS_ModuleId_HWP 8
 #define ETS_ModuleId_FTM 9
-#define MAIN_FirmwareName "Smart Home Bridge"
+#define MAIN_FirmwareName "Smart Home Bridge (Debug)"
 #define MAIN_OpenBusId 0xAE
-#define MAIN_ApplicationNumber 42
-#define MAIN_ApplicationVersion 37
+#define MAIN_ApplicationNumber 41
+#define MAIN_ApplicationVersion 45
 #define MAIN_FirmwareRevision 0
 #define MAIN_ApplicationEncoding iso-8859-15
 #define MAIN_ParameterSize 22064
