@@ -11,7 +11,19 @@
             "group": "test"
         },
         {
+            // Generates src/HardwareProfile.*.gen.xml (not in git) from HardwareManifest.xml; needed before the producer
+            "label": "Build-HardwareProfile",
+            "type": "shell",
+            "command": "pwsh",
+            "args": [
+                "lib/OGM-HardwareConfig/generator/Build-HardwareProfile.ps1"
+            ],
+            "problemMatcher": [],
+            "group": "test"
+        },
+        {
             "label": "OpenBUS-Producer (DEV)",
+            "dependsOn": "Build-HardwareProfile",
             "type": "shell",
             "options": {
                 "cwd": "${workspaceFolder}/src"
