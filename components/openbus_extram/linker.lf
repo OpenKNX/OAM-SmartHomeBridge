@@ -1,0 +1,11 @@
+# OpenBUS Matter bridge: the internal DRAM of the ESP32 is too small for WiFi + lwIP + Matter (CHIP).
+# Zero-initialised data (.bss) of esp-matter / connectedhomeip goes to PSRAM (about 60 KB: Server, InteractionModelEngine,
+# cluster servers, ...). Needs CONFIG_SPIRAM_ALLOW_BSS_SEG_EXTERNAL_MEMORY (also moves .bss of lwip, net80211, pp).
+# The CHIP code runs from flash, it never runs while the cache (and with it the PSRAM) is disabled.
+[mapping:openbus_matter_extram]
+archive: libespressif__esp_matter.a
+entries:
+    if SPIRAM_ALLOW_BSS_SEG_EXTERNAL_MEMORY = y:
+        * (extram_bss)
+    else:
+        * (default)

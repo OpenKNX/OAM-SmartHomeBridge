@@ -1,0 +1,13 @@
+# Matter build (OPENBUS_MATTER), 8 MB flash.
+# NVS 64 KB: Matter keeps fabrics, operational keys, ACLs, bridged endpoint info and attributes there
+# (esp-matter examples use 48 KB). Not OTA compatible with esp_partition_8MB.csv (different layout).
+# Name,   Type, SubType,  Offset,    Size
+nvs,      data, nvs,      0x9000,    0x10000
+otadata,  data, ota,      0x19000,   0x2000
+app0,     app,  ota_0,    0x20000,   0x380000
+app1,     app,  ota_1,    0x3A0000,  0x380000
+spiffs,   data, spiffs,   0x720000,  0xA0000
+coredump, data, coredump, 0x7C0000,  0x10000
+openbus,  data, 0x99,     0x7D0000,  0x8000
+knx,      data, 0x99,     0x7E0000,  0x10000
+other,    data, 0x99,     0x7F0000,  0x10000
