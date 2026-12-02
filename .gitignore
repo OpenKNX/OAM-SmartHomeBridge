@@ -38,3 +38,5 @@ idf_component.yml
 components/*
 !components/openbus_extram/
 !components/openbus_extram/CMakeLists.txt
+!components/openbus_kconfig/
+!components/openbus_kconfig/CMakeLists.txt

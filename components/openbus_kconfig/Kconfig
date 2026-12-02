@@ -1,0 +1,9 @@
+# OpenBUS: additions to the Kconfig of other components.
+#
+# connectedhomeip (esp-matter 1.5.1) defines the GPIO range of its Ethernet options only for ESP32, S2, C3, S3 and H2.
+# On the ESP32-P4 GPIO_RANGE_MAX stays empty and kconfgen fails with ENABLE_ETHERNET_TELEMETRY (Matter over Ethernet).
+# A second definition of the symbol adds the P4 default (Kconfig uses the first default whose condition is true).
+config GPIO_RANGE_MAX
+    int
+    depends on ENABLE_ETHERNET_TELEMETRY
+    default 54 if IDF_TARGET_ESP32P4

@@ -1,0 +1,17 @@
+# Matter build (OPENBUS_MATTER), 16 MB flash (e.g. ESP32-P4 boards).
+# Own layout, not OTA compatible with the OGM-Common esp32_16mb.csv (used by IP-Router / NeoPixel): switch via USB.
+# NVS 404 KB: about 12 entries per bridged endpoint (149 endpoints: about 1900 of 12726 entries). The Arduino core
+#   erases the whole NVS partition at boot when it has no free page left, so it must never run full.
+# otadata is not at 0xe000: OGM-Common prepare_esp32_partitions.py takes the boot_app0.bin offset from this table.
+# No phy_init: WiFi variants use the PHY init data of the firmware, the calibration is kept in the NVS.
+# App 2 x 4 MB (Matter firmware about 2.4 MB), LittleFS 7.3 MB (WebVisu images, custom icons).
+# Name,   Type, SubType,  Offset,    Size
+nvs,      data, nvs,      0x9000,    0x65000
+otadata,  data, ota,      0x6E000,   0x2000
+coredump, data, coredump, 0x70000,   0x10000
+knx,      data, 0x99,     0x80000,   0x10000
+openbus,  data, 0x99,     0x90000,   0x10000
+app0,     app,  ota_0,    0xA0000,   0x400000
+app1,     app,  ota_1,    0x4A0000,  0x400000
+spiffs,   data, spiffs,   0x8A0000,  0x750000
+other,    data, 0x99,     0xFF0000,  0x10000
